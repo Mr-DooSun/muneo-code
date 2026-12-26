@@ -21,6 +21,7 @@ Claude Code and Codex are the first agents planned.
 
 Currently in Korean.
 
+- [Background and decisions](docs/background.md): why this exists, what is settled, questions still to work through
 - [Design](docs/design.md): scope, architecture and open questions
 - [Performance budgets](docs/performance.md): the limits and how they are measured
 
