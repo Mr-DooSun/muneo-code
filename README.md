@@ -1,10 +1,29 @@
 # Muneo Code
 
-**Muneo Code** (문어, *moo-nuh*, Korean for "octopus"): one light body, many arms.
+English | [한국어](README.ko.md)
 
-코딩 에이전트를 여러 개 동시에 돌리는 맥용 네이티브 ADE. 채팅, diff, 작업 목록을 갖춘 GUI이면서, 며칠을 켜 둬도 처음처럼 가벼운 것이 목표다.
+**Muneo** (*moo-nuh*, 문어) is Korean for "octopus": one light body, many arms.
 
-> 설계 단계. 아직 실행할 수 있는 앱은 없다.
+Muneo Code is a native macOS app for running many coding agents side by side. It aims to give you chat, diffs and a task list in a real GUI, and to stay as light after days of use as it was at launch.
 
-- [설계](docs/design.md): 무엇을 만들고 어떤 구조로 가는지
-- [성능 기준](docs/performance.md): 넘으면 안 되는 숫자와 재는 방법
+> **Status: design stage.** There is no app to run yet.
+
+## Goals
+
+- **Light first.** Memory and CPU budgets come before features.
+- **Native.** No Electron and no web views.
+- **Nothing left behind.** Closing a session ends its processes and frees its memory.
+- **Agents outlive the window.** Quitting the app does not stop work in progress.
+
+Claude Code and Codex are the first agents planned.
+
+## Docs
+
+Currently in Korean.
+
+- [Design](docs/design.md): scope, architecture and open questions
+- [Performance budgets](docs/performance.md): the limits and how they are measured
+
+## License
+
+[Apache License 2.0](LICENSE)
