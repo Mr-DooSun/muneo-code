@@ -4,7 +4,7 @@
 
 ## 정함
 
-- 이름은 Muneo, 맥 전용으로 시작한다.
+- 이름은 Muneo Code, 명령어는 `muneo`다. 맥 전용으로 시작한다.
 - Paseo, Orca, Codex 앱처럼 채팅과 작업 목록이 중심인 GUI다. 터미널 앱이 아니다.
 - 메모리와 CPU를 적게 쓰고, 오래 켜 둬도 늘지 않아야 한다. 기능보다 [성능 기준](performance.md)이 먼저다.
 
@@ -22,7 +22,7 @@
 ## 구조 (제안)
 
 ```
-Muneo.app (Swift, AppKit)          화면만 맡는다. 꺼도 에이전트는 계속 돈다.
+Muneo Code.app (Swift, AppKit)     화면만 맡는다. 꺼도 에이전트는 계속 돈다.
     │  유닉스 소켓
 muneod (데몬)                       세션, 프로세스, worktree, 기록의 유일한 주인
     ├─ claude   stream-json

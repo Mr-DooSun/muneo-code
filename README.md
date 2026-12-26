@@ -1,6 +1,6 @@
-# Muneo
+# Muneo Code
 
-**Muneo** (문어, *moo-nuh*, Korean for "octopus"): one light body, many arms.
+**Muneo Code** (문어, *moo-nuh*, Korean for "octopus"): one light body, many arms.
 
 코딩 에이전트를 여러 개 동시에 돌리는 맥용 네이티브 ADE. 채팅, diff, 작업 목록을 갖춘 GUI이면서, 며칠을 켜 둬도 처음처럼 가벼운 것이 목표다.
 
