@@ -11,7 +11,7 @@ Muneo Code is a native macOS app for running many coding agents side by side. It
 ## Goals
 
 - **Light first.** Memory and CPU budgets come before features.
-- **Native.** No Electron and no web views.
+- **Native.** The interface is drawn with AppKit, not Electron or web views.
 - **Nothing left behind.** Closing a session ends its processes and frees its memory.
 - **Agents outlive the window.** Quitting the app does not stop work in progress.
 
