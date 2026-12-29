@@ -8,8 +8,9 @@
 
 > 설계 단계. 아직 실행할 수 있는 앱은 없다.
 
-- [배경과 결정 기록](docs/background.md): 왜 만들고 무엇을 정했는지, 더 따져 볼 질문
+- [배경과 결정 기록](docs/background.md): 왜 만들고 무엇을 왜 정했는지
 - [설계](docs/design.md): 무엇을 만들고 어떤 구조로 가는지
+- [atrium에서 가져올 기능](docs/atrium-features.md): 1, 2단계에서 빠짐없이 옮길 목록
 - [성능 기준](docs/performance.md): 넘으면 안 되는 숫자와 재는 방법
 
 ## 라이선스

@@ -21,8 +21,9 @@ Claude Code and Codex are the first agents planned.
 
 Currently in Korean.
 
-- [Background and decisions](docs/background.md): why this exists, what is settled, questions still to work through
-- [Design](docs/design.md): scope, architecture and open questions
+- [Background and decisions](docs/background.md): why this exists, what is settled and why
+- [Design](docs/design.md): scope, stages and architecture
+- [Features carried over from atrium](docs/atrium-features.md): the checklist for the first two stages
 - [Performance budgets](docs/performance.md): the limits and how they are measured
 
 ## License
