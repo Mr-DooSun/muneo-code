@@ -24,6 +24,7 @@ Currently in Korean.
 - [Background and decisions](docs/background.md): why this exists, what is settled and why
 - [Design](docs/design.md): scope, stages and architecture
 - [Features carried over from atrium](docs/atrium-features.md): the checklist for the first two stages
+- [Work prompts](docs/prompts.md): what to hand to agents at each stage
 - [Performance budgets](docs/performance.md): the limits and how they are measured
 
 ## License
